@@ -1,0 +1,8 @@
+
+{
+  "name": "AK BAZAR - Business Management Suite",
+  "description": "A comprehensive, multi-user local business management platform for inventory, sales, expenses, and AI-driven business insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
